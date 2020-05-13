@@ -6,7 +6,7 @@ _The Mobile solutions is a enterprise resource management software for mobile se
 
 ## General overview:
 
-<iframe src="https://docs.google.com/document/d/e/2PACX-1vTvXnWASUPk7isLZHZ2cKCAHdULjyKMRhkmgN-m9sPIiNvjzmzZ1gy09UasGryJXWrp8p9E9R57bHE-/pub?embedded=true"></iframe>
+https://docs.google.com/document/d/e/2PACX-1vTvXnWASUPk7isLZHZ2cKCAHdULjyKMRhkmgN-m9sPIiNvjzmzZ1gy09UasGryJXWrp8p9E9R57bHE-/pub
 
 ## Architecture & Technologies:
 * Java with [JavaFX](https://openjfx.io/) 
